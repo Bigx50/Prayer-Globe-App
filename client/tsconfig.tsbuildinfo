@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/GlobalHud.tsx","./src/components/LocationDrawer.tsx","./src/components/PrayerGlobeCanvas.tsx","./src/data/isoNumericToIso3.ts","./src/utils/earthTextures.ts","./src/utils/format.ts","./src/utils/glowCanvas.ts"],"version":"5.9.3"}

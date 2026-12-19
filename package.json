@@ -1,0 +1,15 @@
+{
+  "name": "prayer-globe-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive 3D Prayer Globe with 24-hour rolling orbital glows and Joshua Project API integration",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c yellow,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "test": "npm --prefix server run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

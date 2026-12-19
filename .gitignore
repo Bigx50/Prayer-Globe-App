@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+client/dist/
+server/dist/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+server/.env
+
+# Local SQLite database files
+*.db
+*.db-shm
+*.db-wal
+server/data/
+
+# OS & Editor
+.DS_Store
+*.log
+.vscode/
+.idea/
